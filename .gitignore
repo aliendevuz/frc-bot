@@ -1,0 +1,7 @@
+.env
+node_modules/
+dist/
+localstack-data/
+*.log
+.DS_Store
+.vscode/
